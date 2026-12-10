@@ -250,8 +250,7 @@ MPU6500/
 │
 ├── MPU6500.ino
 ├── README.md
-└── Circuit_Diagram/
-    └── MPU6500_Circuit.png
+└── Datasheet.pdf
 ```
 
 ---
